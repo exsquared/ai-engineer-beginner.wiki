@@ -14,20 +14,6 @@ This course bridges the gap between traditional software development and modern 
 
 ---
 
-## 🧭 Is This the Right Name?
-
-✅ “Path to AI Engineers — Beginner’s Guide” works well **if**:
-- Your learners are software engineers *new to LLMs/AI*, but **not** new to engineering
-- The focus is practical, hands-on AI workflows, not math or theory
-
-If your audience includes **senior developers or tech leads**, a more precise name might be:
-- “LLM Engineer Bootcamp: From Prompts to Production”
-- “AI Workflow Engineering: Building with LLMs, Agents & RAG”
-
-But your current name is valid for first-timers entering applied AI.
-
----
-
 ## 📘 What You'll Learn
 
 By the end of this course, you’ll be able to:
