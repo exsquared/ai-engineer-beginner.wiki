@@ -48,19 +48,20 @@ By the end of this course, you’ll be able to:
 
 | Module | Topic |
 |--------|-------|
-| Day 0 | When to Use AI vs Logic vs Rules |
-| Day 1 | LLM Internals (Tokens, Attention, Sampling) |
-| Day 2 | Context Engineering + RAG Fundamentals |
-| Day 3 | Prompt Crafting & Format Control |
-| Day 4 | Intent Extraction + Routing Logic |
-| Day 5 | Multi-Step Workflow Composition |
-| Challenge Lab 1 | Prompting, RAG, Intent & Chaining Breakdowns |
-| Day 6 | Agent-to-Agent Handoff & Coordination |
-| Day 7 | Building with SLMs + Hybrid Fallback Design |
-| Challenge Lab 2 | A2A + SLM Upgrades |
-| Day 8 | Advanced Context Engineering (Reranking, Verifier Agents) |
-| Day 9 | MLOps: Model Deployment, Helm, MLflow |
-| Day 10 | Capstone Project: Full-Stack AI Assistant |
+| Day 0  | When to Use AI vs Logic vs Rules |
+| Day 1  | LLM Internals (Tokens, Attention, Sampling) |
+| Day 2  | Challenge Lab 1 | Fundamentals |
+| Day 3  | Context Engineering + RAG Fundamentals |
+| Day 4  | Prompt Crafting & Format Control |
+| Day 5  | Intent Extraction + Routing Logic |
+| Day 6  | Multi-Step Workflow Composition |
+| Day 7  | Challenge Lab 2 | Prompting, RAG, Intent & Chaining Breakdowns |
+| Day 8  | Agent-to-Agent Handoff & Coordination |
+| Day 9  | Building with SLMs + Hybrid Fallback Design |
+| Day 10 | Challenge Lab 3 | A2A + SLM Upgrades |
+| Day 11 | Advanced Context Engineering (Reranking, Verifier Agents) |
+| Day 12 | MLOps: Model Deployment, Helm, MLflow |
+| Day 13 | Capstone Project: Full-Stack AI Assistant |
 
 ---
 
