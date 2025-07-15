@@ -1,3 +1,5 @@
+# The Builder’s Mindset: Evolving from Rules to Automation to AI
+
 ## 🎯 Learning Outcome
 
 Before you learn how Large Language Models (LLMs) actually work under the hood, you must understand *why* we even reach for AI — and why experienced engineers never start there.
