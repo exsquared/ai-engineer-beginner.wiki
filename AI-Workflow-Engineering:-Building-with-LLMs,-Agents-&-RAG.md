@@ -34,7 +34,7 @@ By the end of this course, you’ll be able to:
 
 | Module | Topic |
 |--------|-------|
-| Day 0  | [The Builder’s Mindset: Evolving from Rules to Automation to AI] (https://github.com/exsquared/ai-engineer-beginner/wiki/Day-0-%E2%80%94-The-Builder%E2%80%99s-Mindset:-Evolving-from-Rules-to-Automation-to-AI) |
+| Day 0  | [The Builder’s Mindset: Evolving from Rules to Automation to AI] (Day 0 — The Builder’s Mindset: Evolving from Rules to Automation to AI) |
 | Day 1  | LLMs Under the Hood: How They Really Work & How Builders Keep Control |
 | Day 2  | Challenge Lab 1 | Fundamentals |
 | Day 3  | Context Engineering & RAG: Keeping LLMs Grounded in the Real World |
