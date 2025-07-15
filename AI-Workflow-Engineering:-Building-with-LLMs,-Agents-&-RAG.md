@@ -34,19 +34,19 @@ By the end of this course, you’ll be able to:
 
 | Module | Topic |
 |--------|-------|
-| Day 0  | When to Use AI vs Logic vs Rules |
-| Day 1  | LLM Internals (Tokens, Attention, Sampling) |
+| Day 0  | The Builder’s Mindset: Evolving from Rules to Automation to AI |
+| Day 1  | LLMs Under the Hood: How They Really Work & How Builders Keep Control |
 | Day 2  | Challenge Lab 1 | Fundamentals |
-| Day 3  | Context Engineering + RAG Fundamentals |
-| Day 4  | Prompt Crafting & Format Control |
-| Day 5  | Intent Extraction + Routing Logic |
-| Day 6  | Multi-Step Workflow Composition |
+| Day 3  | Context Engineering & RAG: Keeping LLMs Grounded in the Real World |
+| Day 4  | Prompt Crafting & System Roles: How to Talk to LLMs Like a Builder |
+| Day 5  | Chaining & Intent: Building Small AI Agents That Understand What to Do |
+| Day 6  | Composing LLM Workflows: How to Chain Tasks That Don’t Break in Production |
 | Day 7  | Challenge Lab 2 | Prompting, RAG, Intent & Chaining Breakdowns |
-| Day 8  | Agent-to-Agent Handoff & Coordination |
-| Day 9  | Building with SLMs + Hybrid Fallback Design |
-| Day 10 | Challenge Lab 3 | A2A + SLM Upgrades |
-| Day 11 | Advanced Context Engineering (Reranking, Verifier Agents) |
-| Day 12 | MLOps: Model Deployment, Helm, MLflow |
+| Day 8  | A2A Orchestration: How Agents Collaborate & Delegate Tasks in Production |
+| Day 9  | SLMs in Practice: Building with Small Language Models You Can Actually Deploy |
+| Day 10 | Challenge Lab 3 | Agent Collaboration + Small Model Constraints |
+| Day 11 | Advanced Context Engineering: Making RAG Smarter, Cheaper, and More Reliable |
+| Day 12 | MLOps for LLM & SLM: Serving, Scaling & Monitoring AI Workflows |
 | Day 13 | Capstone Project: Full-Stack AI Assistant |
 
 ---
