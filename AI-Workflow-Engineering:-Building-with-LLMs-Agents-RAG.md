@@ -34,7 +34,7 @@ By the end of this course, you’ll be able to:
 
 | Module | Topic |
 |--------|-------|
-| Day 0  | [The Builder’s Mindset: Evolving from Rules to Automation to AI](the-builders-mindset-evolving-from-rules-to-automation-to-ai) |
+| Day 0  | [The Builder’s Mindset: Evolving from Rules to Automation to AI](the-builders-mindset-evolving-from-rules-to-automation-to-ai.md) |
 | Day 1  | [LLMs Under the Hood: How They Really Work & How Builders Keep Control](llms-under-the-hood-how-they-really-work-and-how-builders-keep-control) |
 | Day 2  | [Challenge Lab 1 | Fundamentals](challenge-lab-1-foundations) |
 | Day 3  | [Context Engineering & RAG: Keeping LLMs Grounded in the Real World](context-engineering-rag-keeping-llms-grounded-in-the-real-world) |
